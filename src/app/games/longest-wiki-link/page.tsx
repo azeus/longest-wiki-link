@@ -479,7 +479,7 @@ export default function LongestWikiLinkPage() {
         <div className="flex items-center gap-3 shrink-0">
           <button
             onClick={() => share()}
-            className="font-jost text-[9px] md:text-[10px] tracking-[0.15em] uppercase bg-terracotta text-warm-white px-3 py-1.5 hover:bg-deep-brown transition-colors"
+            className="font-jost text-[9px] md:text-[10px] tracking-[0.15em] uppercase bg-terracotta text-warm-white px-4 py-2.5 hover:bg-deep-brown transition-colors"
           >
             {copied ? 'Copied!' : 'Share'}
           </button>
